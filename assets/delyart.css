@@ -272,7 +272,7 @@ main:focus{outline:none}
 .hero-web{padding-block:var(--e6) var(--e7)}
 .hero-web .chapo{margin-top:var(--e4)}
 .hero-web .actions{margin-top:var(--e4)}
-@media (min-width:64rem){.hero-web .titre-h1{grid-column:1/11}.hero-web .chapo,.hero-web .actions{grid-column:6/12}}
+@media (min-width:64rem){.hero-web .titre-h1{grid-column:1/11}.hero-web .chapo,.hero-web .actions{grid-column:1/8}}
 
 /* ---------- 9. Scène signature : le logo qui se démonte ----------
    Sans JavaScript ou en mouvement réduit : une page statique (logo + 5 lectures).
@@ -512,3 +512,11 @@ main:focus{outline:none}
 
 html,body{overflow-x:clip}
 a:active,button:active{translate:0 1px}
+
+/* Pages légales (V17) */
+.legal{max-width:68ch;padding-block:var(--e6)}
+.legal h2{font-size:var(--t4);margin-top:var(--e5);margin-bottom:var(--e1)}
+.legal p,.legal li{margin-top:var(--e2);color:var(--doux)}
+.legal ul{display:block;list-style:disc;padding-left:1.25em}
+.legal .maj{margin-top:var(--e3);font-size:var(--t1)}
+.legal a{text-decoration:underline}
