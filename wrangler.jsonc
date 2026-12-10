@@ -1,7 +1,7 @@
 {
   // Réglages Cloudflare pour le site DELYART.
   // "name" doit être le nom de ton Worker (le début de l'adresse : delyar-portfolio).
-  "name": "delyart-portfolio",
+  "name": "delyar-portfolio",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./",

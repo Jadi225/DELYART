@@ -57,7 +57,7 @@
     <a class="marque" href="index.html" aria-label="DELYART, retour à l'accueil"><svg viewBox="72 19 125 178" aria-hidden="true" focusable="false"><use href="#pD"/></svg><span>DELYART</span></a>
     <nav aria-label="Navigation principale">
       <ul class="nav">
-        <li><a class="nav-sec" href="#services">Services</a></li><li><a class="nav-sec" href="#affiches">Affiches</a></li><li><a class="nav-sec" href="#etiquettes">Étiquettes</a></li><li><a class="nav-sec" href="#apropos">À propos</a></li><li><a class="nav-sec" href="#contact">Contact</a></li>
+        <li><a class="nav-sec" href="#projets">Projets</a></li><li><a class="nav-sec" href="#services">Services</a></li><li><a class="nav-sec" href="#apropos">À propos</a></li><li><a class="nav-sec" href="#contact">Contact</a></li>
         <li><a class="nav-wa" href="https://wa.me/2250757887372?text=Bonjour%2C%20j%27ai%20vu%20votre%20portfolio%20DELYART%20%28Graphisme%29.%20J%27aimerais%20discuter%20d%27un%20projet%20%3A%20logo%2C%20identit%C3%A9%20visuelle%20ou%20flyer.%20Voici%20mon%20besoin%20%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg><span>WhatsApp</span></a></li>
         <li><a class="bascule" href="web.html">Web<svg class="ico" aria-hidden="true" focusable="false"><use href="#i-fleche"/></svg></a></li>
       </ul>
@@ -112,48 +112,60 @@
     </div>
   </section>
 
-  <section class="section" id="projet" aria-labelledby="t-projet">
+  <div class="bande-defil" role="group" aria-label="Ce que je fais : logos, identités visuelles, affiches, flyers, étiquettes, packaging, réseaux sociaux">
+    <div class="piste"><ul><li>Logos</li><li>Identités visuelles</li><li>Affiches</li><li>Flyers</li><li>Étiquettes</li><li>Packaging</li><li>Réseaux sociaux</li></ul><ul aria-hidden="true"><li>Logos</li><li>Identités visuelles</li><li>Affiches</li><li>Flyers</li><li>Étiquettes</li><li>Packaging</li><li>Réseaux sociaux</li></ul></div>
+  </div>
+
+  <section class="section projets" id="projets" aria-labelledby="t-projets">
     <div class="cadre grille">
-      <h2 class="titre masque" id="t-projet">DELYART, mon propre logo</h2>
-      <div class="mentions"><span class="mention mention-forte">Projet personnel</span><span class="mention">Logo</span><span class="mention">Identité</span></div>
-      <div class="grille livrables u-p0">
-        <figure class="livre-3d">
-          <!-- Version volume : le même dessin que la version plate (mêmes tracés), avec ombre et relief calculés en SVG. -->
-          <div class="repere livre-volume"><svg viewBox="-62 -20 318 256" role="img" aria-labelledby="t-vol" focusable="false">
-            <title id="t-vol">Logo DELYART en version volume : le D, la plume et la courbe avec ombre portée et relief</title>
-            <defs>
-              <filter id="relief" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB">
-                <feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/>
-                <feSpecularLighting in="b" surfaceScale="5" specularConstant=".85" specularExponent="22" lighting-color="#fff6e0" result="s"><fePointLight x="-40" y="-60" z="130"/></feSpecularLighting>
-                <feComposite in="s" in2="SourceAlpha" operator="in" result="s2"/>
-                <feComposite in="SourceGraphic" in2="s2" operator="arithmetic" k1="0" k2="1" k3=".75" k4="0" result="lit"/>
-                <feDropShadow in="lit" dx="5" dy="9" stdDeviation="6" flood-color="#000" flood-opacity=".55"/>
-              </filter>
-            </defs>
-            <g filter="url(#relief)"><use href="#pD"/><use href="#pNib"/><use href="#pCurve"/></g>
-          </svg></div>
-          <figcaption class="legende"><b>Version volume</b><span>Relief vectoriel</span></figcaption>
-        </figure>
-        <figure class="livre-plat-fig">
-          <div class="repere livre-plat"><svg viewBox="-4 8 206 206" aria-hidden="true" focusable="false"><use href="#pD"/><use href="#pNib"/><use href="#pCurve"/></svg></div>
-          <figcaption class="legende"><b>Version plate</b><span>Vectoriel</span></figcaption>
-        </figure>
-        <div class="livre-nuances">
-          <h3 class="sous-titre u-mt0">Palette</h3>
-          <ul class="nuances">
-            <li><i class="sw-ambre"></i><span><b>Ambre</b><small>#F59E0B</small></span></li>
-            <li><i class="sw-orange"></i><span><b>Orange</b><small>#F7931E</small></span></li>
-            <li><i class="sw-mauve"></i><span><b>Mauve</b><small>#8B5A7C</small></span></li>
-            <li><i class="sw-indigo"></i><span><b>Indigo</b><small>#3B3490</small></span></li>
-          </ul>
+      <p class="rubrique"><span>01</span> // Projets</p>
+      <h2 class="titre masque" id="t-projets">Projets</h2>
+      <div class="slider" data-slider role="region" aria-roledescription="carrousel" aria-label="Projets Graphisme">
+        <ul class="slider-piste" tabindex="0" aria-label="Projets Graphisme : faites glisser ou utilisez les flèches">
+        <li class="slide" aria-label="Projet 1 sur 3">
+          <div class="slide-visuel" aria-hidden="true"><svg viewBox="-4 8 206 206" focusable="false" aria-hidden="true"><use href="#pD"/><use href="#pNib"/><use href="#pCurve"/></svg></div>
+          <div class="slide-texte">
+            <p class="etiquette"><span class="planche">01 / 03</span>Logo, identité · 2026</p>
+            <h3><a class="slide-lien" href="projets.html#projet-logo">DELYART, mon propre logo</a></h3>
+            <p class="texte-doux">Un D, une plume et une courbe de Bézier, en version plate et en version volume.</p>
+            <div class="mentions"><span class="mention mention-forte">Projet personnel</span></div>
+            <span class="slide-voir" aria-hidden="true">Voir le projet<svg class="ico" focusable="false"><use href="#i-fleche"/></svg></span>
+          </div>
+        </li>
+        <li class="slide" aria-label="Projet 2 sur 3">
+          <div class="slide-visuel" aria-hidden="true"><img src="images/affiche-mon-maquis-carre.webp" width="1000" height="1000" alt="" loading="lazy" decoding="async"></div>
+          <div class="slide-texte">
+            <p class="etiquette"><span class="planche">02 / 03</span>Affiche, réseaux sociaux · 2026</p>
+            <h3><a class="slide-lien" href="projets.html#affiches">Mon Maquis, visuels de lancement</a></h3>
+            <p class="texte-doux">Une affiche carrée et deux bannières pour lancer mon application de gestion de maquis.</p>
+            <div class="mentions"><span class="mention mention-forte">Projet personnel</span></div>
+            <span class="slide-voir" aria-hidden="true">Voir le projet<svg class="ico" focusable="false"><use href="#i-fleche"/></svg></span>
+          </div>
+        </li>
+        <li class="slide" aria-label="Projet 3 sur 3">
+          <div class="slide-visuel" aria-hidden="true"><img src="images/etiquette-passion.webp" width="600" height="908" alt="" loading="lazy" decoding="async"><img src="images/etiquette-citron.webp" width="600" height="908" alt="" loading="lazy" decoding="async"><img src="images/etiquette-bissap.webp" width="600" height="905" alt="" loading="lazy" decoding="async"></div>
+          <div class="slide-texte">
+            <p class="etiquette"><span class="planche">03 / 03</span>Étiquettes, packaging · 2026</p>
+            <h3><a class="slide-lien" href="projets.html#etiquettes">Les Délices d’Adélaïde, étiquettes de jus</a></h3>
+            <p class="texte-doux">Cinq étiquettes noir et or pour des jus naturels d’Abidjan, une couleur par saveur.</p>
+            <div class="mentions"><span class="mention mention-forte">Travail pour une cliente · service gratuit</span></div>
+            <span class="slide-voir" aria-hidden="true">Voir le projet<svg class="ico" focusable="false"><use href="#i-fleche"/></svg></span>
+          </div>
+        </li>
+        </ul>
+        <div class="slider-commandes">
+          <button class="btn btn-trait slider-btn" type="button" data-prec aria-label="Projet précédent"><svg class="ico ico-retour" aria-hidden="true" focusable="false"><use href="#i-fleche"/></svg></button>
+          <p class="slider-etat" aria-live="polite"><b data-cur>01</b> / <span data-tot>00</span></p>
+          <button class="btn btn-trait slider-btn" type="button" data-suiv aria-label="Projet suivant"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-fleche"/></svg></button>
+          <a class="btn btn-trait slider-tous" href="projets.html">Voir tous les projets<svg class="ico" aria-hidden="true" focusable="false"><use href="#i-fleche"/></svg></a>
         </div>
       </div>
-      <p class="demo-note">C’est le seul projet de logo que je montre pour l’instant, et c’est le mien : aucune commande client, juste ma propre marque.</p>
     </div>
   </section>
 
   <section class="section" id="services" aria-labelledby="t-services">
     <div class="cadre grille">
+      <p class="rubrique"><span>02</span> // Services</p>
       <h2 class="titre masque" id="t-services">Ce que je fais pour vous</h2>
       <ul class="tarifs">
         <li><h3>Logos</h3><p>Un symbole simple, lisible en grand comme en petit, livré en vectoriel pour tous vos supports.</p><span class="prix">À partir de 25 000 FCFA</span></li>
@@ -164,39 +176,9 @@
     </div>
   </section>
 
-  <section class="section" id="affiches" aria-labelledby="t-affiches">
-    <div class="cadre grille">
-      <h2 class="titre masque" id="t-affiches">Mon Maquis, visuels de lancement</h2>
-      <div class="mentions"><span class="mention mention-forte">Projet personnel</span><span class="mention">Affiche</span><span class="mention">Réseaux sociaux</span></div>
-      <p class="chapo u-mt3">Trois formats pour présenter mon application de gestion de maquis : une affiche carrée, une bannière pour les réseaux et une bannière large pour la boutique.</p>
-      <div class="grille affiches u-p0">
-        <figure class="aff-carre"><div class="repere"><picture><source type="image/avif" srcset="images/affiche-mon-maquis-carre-500.avif 500w, images/affiche-mon-maquis-carre.avif 1000w" sizes="(min-width: 64rem) 45vw, 100vw"><img src="images/affiche-mon-maquis-carre.webp" srcset="images/affiche-mon-maquis-carre-500.webp 500w, images/affiche-mon-maquis-carre.webp 1000w" sizes="(min-width: 64rem) 45vw, 100vw" width="1000" height="1000" alt="Affiche Mon Maquis : « Sache chaque soir si ton maquis a gagné ou perdu », trois écrans de l'application et le bouton Ventes, Pertes, Bilan" loading="lazy" decoding="async"></picture><span class="tampon" aria-hidden="true"><b>Bon à tirer</b></span></div><figcaption class="legende"><b>Affiche carrée</b><span>1:1</span></figcaption></figure>
-        <figure class="aff-reseaux"><div class="repere"><picture><source type="image/avif" srcset="images/banniere-mon-maquis-reseaux-600.avif 600w, images/banniere-mon-maquis-reseaux.avif 1200w" sizes="(min-width: 64rem) 38vw, 100vw"><img src="images/banniere-mon-maquis-reseaux.webp" srcset="images/banniere-mon-maquis-reseaux-600.webp 600w, images/banniere-mon-maquis-reseaux.webp 1200w" sizes="(min-width: 64rem) 38vw, 100vw" width="1200" height="627" alt="Bannière Mon Maquis pour les réseaux sociaux : le message, deux écrans du bilan et le bouton Paiement unique" loading="lazy" decoding="async"></picture></div><figcaption class="legende"><b>Bannière réseaux</b><span>1200 × 627</span></figcaption></figure>
-        <figure class="aff-large"><div class="repere"><picture><source type="image/avif" srcset="images/banniere-mon-maquis-large-700.avif 700w, images/banniere-mon-maquis-large.avif 1404w" sizes="(min-width: 64rem) 45vw, 100vw"><img src="images/banniere-mon-maquis-large.webp" srcset="images/banniere-mon-maquis-large-700.webp 700w, images/banniere-mon-maquis-large.webp 1404w" sizes="(min-width: 64rem) 45vw, 100vw" width="1404" height="520" alt="Bannière large Mon Maquis : le message, deux écrans du bilan et le bouton Mon Maquis, paiement unique" loading="lazy" decoding="async"></picture></div><figcaption class="legende"><b>Bannière boutique</b><span>1404 × 520</span></figcaption></figure>
-      </div>
-      <p class="texte-doux u-mt4">Le message tient en une phrase : savoir chaque soir si le maquis a gagné ou perdu. Les couleurs chaudes (brun, orange, crème) reprennent celles de l’application, et la mention « fonctionne sans internet » répond à un vrai besoin du terrain. Voir le projet côté <a href="web.html#projet">Web</a>.</p>
-    </div>
-  </section>
-
-  <section class="section" id="etiquettes" aria-labelledby="t-etiquettes">
-    <div class="cadre grille">
-      <h2 class="titre masque" id="t-etiquettes">Les Délices d’Adélaïde, étiquettes de jus</h2>
-      <div class="mentions"><span class="mention mention-forte">Travail pour une cliente · service gratuit</span><span class="mention">Étiquette</span><span class="mention">Packaging</span></div>
-      <p class="chapo u-mt3">Cinq étiquettes ovales, noir et or, pour les jus naturels d’une vendeuse d’Abidjan : passion, gnamankou, tamarin, citron et bissap. Chaque jus garde sa couleur pour qu’on le reconnaisse d’un coup d’œil, sur des bouteilles de récupération de 1 L et 50 cl.</p>
-      <div class="etiquettes-rang u-p0">
-        <figure><div class="repere"><img src="images/etiquette-passion.webp" width="600" height="908" alt="Étiquette noir et or du jus Passion pour Les Délices d'Adélaïde : nom du jus, fruit sur une éclaboussure de couleur, sceau 100 % naturel" loading="lazy" decoding="async"></div><figcaption class="legende"><b>Passion</b></figcaption></figure>
-        <figure><div class="repere"><img src="images/etiquette-gnamankou.webp" width="600" height="908" alt="Étiquette noir et or du jus Gnamankou pour Les Délices d'Adélaïde : nom du jus, fruit sur une éclaboussure de couleur, sceau 100 % naturel" loading="lazy" decoding="async"></div><figcaption class="legende"><b>Gnamankou</b></figcaption></figure>
-        <figure><div class="repere"><img src="images/etiquette-tamarin.webp" width="600" height="908" alt="Étiquette noir et or du jus Tamarin pour Les Délices d'Adélaïde : nom du jus, fruit sur une éclaboussure de couleur, sceau 100 % naturel" loading="lazy" decoding="async"></div><figcaption class="legende"><b>Tamarin</b></figcaption></figure>
-        <figure><div class="repere"><img src="images/etiquette-citron.webp" width="600" height="908" alt="Étiquette noir et or du jus Citron pour Les Délices d'Adélaïde : nom du jus, fruit sur une éclaboussure de couleur, sceau 100 % naturel" loading="lazy" decoding="async"></div><figcaption class="legende"><b>Citron</b></figcaption></figure>
-        <figure><div class="repere"><img src="images/etiquette-bissap.webp" width="600" height="905" alt="Étiquette noir et or du jus Bissap pour Les Délices d'Adélaïde : nom du jus, fruit sur une éclaboussure de couleur, sceau 100 % naturel" loading="lazy" decoding="async"></div><figcaption class="legende"><b>Bissap</b></figcaption></figure>
-      </div>
-      <p class="texte-doux u-mt4">La cliente avait déjà son affiche et son nom, « Adélaïde ». J’ai gardé son logo tel quel, avec sa police et sa couronne, et j’ai ajouté « Les Délices d' » au-dessus pour en faire une vraie marque. Le fichier est prêt à imprimer en deux tailles (90 × 136 mm et 63 × 95 mm), avec les textes et les formes en vectoriel pour rester nets.</p>
-      <p class="demo-note">Mises en page prêtes pour l’imprimeur, pas encore testées sur bouteille : un essai sur une seule étiquette reste à faire avant la série.</p>
-    </div>
-  </section>
-
   <section class="section" id="apropos" aria-labelledby="t-apropos">
     <div class="cadre grille">
+      <p class="rubrique"><span>03</span> // À propos</p>
       <h2 class="titre masque apropos-titre" id="t-apropos">Derrière DELYART, Jardel.</h2>
       <div class="apropos-texte">
         <p>Je suis graphiste et web designer indépendant à Abidjan. Je dessine des logos, des identités visuelles et des flyers, et je crée des applications simples, pensées d’abord pour le téléphone.</p>
@@ -213,8 +195,10 @@
 
   <section class="section contact" id="contact" aria-labelledby="t-contact">
     <div class="cadre grille">
+      <p class="rubrique"><span>04</span> // Contact</p>
       <h2 class="titre masque" id="t-contact">Des identités qui ont du caractère. Construisons la vôtre.</h2>
       <p class="chapo">Un logo, une identité ou un flyer à créer ? <span class="u-nw">Écrivez-moi</span>, je réponds vite.</p>
+      <p class="horloge"><span class="point" aria-hidden="true"></span>Abidjan · <time data-horloge>GMT</time> · heure locale</p>
       <p><a class="courriel" href="mailto:contact.delyart@gmail.com">contact.<wbr>delyart<wbr>@gmail.com</a></p>
       <ul class="actions">
         <li><a class="btn btn-plein" href="https://wa.me/2250757887372?text=Bonjour%2C%20j%27ai%20vu%20votre%20portfolio%20DELYART%20%28Graphisme%29.%20J%27aimerais%20discuter%20d%27un%20projet%20%3A%20logo%2C%20identit%C3%A9%20visuelle%20ou%20flyer.%20Voici%20mon%20besoin%20%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg>Écrire sur WhatsApp</a></li>
@@ -230,6 +214,7 @@
     <ul>
       <li><a href="index.html">Accueil</a></li>
       <li><a href="web.html">Univers Web</a></li>
+      <li><a href="projets.html">Tous les projets</a></li>
       <li><a href="https://instagram.com/delyart" target="_blank" rel="noopener">Instagram</a></li>
       <li><a href="https://behance.net/delyart" target="_blank" rel="noopener">Behance</a></li>
       <li><a href="mentions-legales.html">Mentions légales</a></li>

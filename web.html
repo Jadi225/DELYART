@@ -57,7 +57,7 @@
     <a class="marque" href="index.html" aria-label="DELYART, retour à l'accueil"><svg viewBox="72 19 125 178" aria-hidden="true" focusable="false"><use href="#pD"/></svg><span>DELYART</span></a>
     <nav aria-label="Navigation principale">
       <ul class="nav">
-        <li><a class="nav-sec" href="#services">Services</a></li><li><a class="nav-sec" href="#projet">Mon Maquis</a></li><li><a class="nav-sec" href="#mariage">Mariage</a></li><li><a class="nav-sec" href="#contact">Contact</a></li>
+        <li><a class="nav-sec" href="#projets">Projets</a></li><li><a class="nav-sec" href="#services">Services</a></li><li><a class="nav-sec" href="#contact">Contact</a></li>
         <li><a class="nav-wa" href="https://wa.me/2250757887372?text=Bonjour%2C%20j%27ai%20vu%20votre%20portfolio%20DELYART%20%28Web%29.%20J%27aimerais%20discuter%20d%27un%20projet%20d%27application%20ou%20de%20site.%20Voici%20mon%20besoin%20%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg><span>WhatsApp</span></a></li>
         <li><a class="bascule" href="graphisme.html">Graphisme<svg class="ico" aria-hidden="true" focusable="false"><use href="#i-fleche"/></svg></a></li>
       </ul>
@@ -67,14 +67,63 @@
 <main id="contenu" tabindex="-1">
   <section class="hero-web" id="accueil" aria-labelledby="t-h1">
     <div class="cadre grille">
-      <h1 class="titre-h1" id="t-h1">Des applications simples, faites pour le terrain.</h1>
-      <p class="chapo">Web designer à Abidjan. Je conçois des sites et des applications faciles à utiliser, rapides, pensés d’abord pour le téléphone.</p>
-      <p class="actions"><a class="btn btn-plein" href="#contact">Me contacter</a><a class="btn btn-trait" href="#projet">Voir les projets</a></p>
+      <p class="rubrique"><span>00</span> // Web · Abidjan · <time data-horloge>GMT</time></p>
+      <h1 class="titre-h1" id="t-h1"><span class="mot"><span style="--i:0">Des</span></span> <span class="mot"><span style="--i:1">applications</span></span> <span class="mot"><span style="--i:2">simples,</span></span> <span class="mot"><span style="--i:3">faites</span></span> <span class="mot"><span style="--i:4">pour</span></span> <span class="mot"><span style="--i:5">le</span></span> <span class="mot"><span style="--i:6">terrain.</span></span></h1>
+      <p class="chapo">Web designer à Abidjan. Je conçois des sites et des applications faciles à utiliser, rapides, pensés d’abord pour le téléphone.</p>
+      <p class="actions"><a class="btn btn-plein" href="#contact">Me contacter</a><a class="btn btn-trait" href="#projets">Voir les projets</a></p>
+      <!-- Décor : un vrai écran de Mon Maquis qui flotte et suit la souris. Pour changer d'écran : images/mon-maquis-N.* -->
+      <div class="hero-tel-zone" aria-hidden="true">
+        <div class="hero-tel"><picture><source type="image/avif" srcset="images/mon-maquis-2-260.avif 260w, images/mon-maquis-2.avif 520w" sizes="17rem"><img src="images/mon-maquis-2.webp" srcset="images/mon-maquis-2-260.webp 260w, images/mon-maquis-2.webp 520w" sizes="17rem" width="520" height="886" alt="" decoding="async"></picture></div>
+        <span class="pastille p1">Hors connexion</span>
+        <span class="pastille p2">Installable</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="bande-defil" role="group" aria-label="Ce que je fais : pages vitrines, sites web, applications, installable sur téléphone, fonctionne hors connexion, bouton whatsapp">
+    <div class="piste"><ul><li>Pages vitrines</li><li>Sites web</li><li>Applications</li><li>Installable sur téléphone</li><li>Fonctionne hors connexion</li><li>Bouton WhatsApp</li></ul><ul aria-hidden="true"><li>Pages vitrines</li><li>Sites web</li><li>Applications</li><li>Installable sur téléphone</li><li>Fonctionne hors connexion</li><li>Bouton WhatsApp</li></ul></div>
+  </div>
+
+  <section class="section projets" id="projets" aria-labelledby="t-projets">
+    <div class="cadre grille">
+      <p class="rubrique"><span>01</span> // Projets</p>
+      <h2 class="titre masque" id="t-projets">Projets</h2>
+      <div class="slider" data-slider role="region" aria-roledescription="carrousel" aria-label="Projets Web">
+        <ul class="slider-piste" tabindex="0" aria-label="Projets Web : faites glisser ou utilisez les flèches">
+        <li class="slide" aria-label="Projet 1 sur 2">
+          <div class="slide-visuel" aria-hidden="true"><img src="images/mon-maquis-1-260.webp" width="260" height="443" alt="" loading="lazy" decoding="async"><img src="images/mon-maquis-2-260.webp" width="260" height="443" alt="" loading="lazy" decoding="async"><img src="images/mon-maquis-3-260.webp" width="260" height="443" alt="" loading="lazy" decoding="async"></div>
+          <div class="slide-texte">
+            <p class="etiquette"><span class="planche">01 / 02</span>Application mobile · 2026</p>
+            <h3><a class="slide-lien" href="projets.html#mon-maquis">Mon Maquis</a></h3>
+            <p class="texte-doux">Une application simple pour suivre ventes, stock et pertes d’un maquis, même sans internet.</p>
+            <div class="mentions"><span class="mention mention-forte">En cours · Projet personnel</span></div>
+            <span class="slide-voir" aria-hidden="true">Voir le projet<svg class="ico" focusable="false"><use href="#i-fleche"/></svg></span>
+          </div>
+        </li>
+        <li class="slide" aria-label="Projet 2 sur 2">
+          <div class="slide-visuel" aria-hidden="true"><img src="images/invitation-apercu.webp" width="1200" height="630" alt="" loading="lazy" decoding="async"></div>
+          <div class="slide-texte">
+            <p class="etiquette"><span class="planche">02 / 02</span>Site web · 2026</p>
+            <h3><a class="slide-lien" href="projets.html#mariage">Invitation de mariage</a></h3>
+            <p class="texte-doux">Une invitation animée qui se partage d’un clic : on ouvre l’enveloppe, on découvre le programme.</p>
+            <div class="mentions"><span class="mention mention-forte">Démo en ligne · Projet personnel</span></div>
+            <span class="slide-voir" aria-hidden="true">Voir le projet<svg class="ico" focusable="false"><use href="#i-fleche"/></svg></span>
+          </div>
+        </li>
+        </ul>
+        <div class="slider-commandes">
+          <button class="btn btn-trait slider-btn" type="button" data-prec aria-label="Projet précédent"><svg class="ico ico-retour" aria-hidden="true" focusable="false"><use href="#i-fleche"/></svg></button>
+          <p class="slider-etat" aria-live="polite"><b data-cur>01</b> / <span data-tot>00</span></p>
+          <button class="btn btn-trait slider-btn" type="button" data-suiv aria-label="Projet suivant"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-fleche"/></svg></button>
+          <a class="btn btn-trait slider-tous" href="projets.html">Voir tous les projets<svg class="ico" aria-hidden="true" focusable="false"><use href="#i-fleche"/></svg></a>
+        </div>
+      </div>
     </div>
   </section>
 
   <section class="section" id="services" aria-labelledby="t-services">
     <div class="cadre grille">
+      <p class="rubrique"><span>02</span> // Services</p>
       <h2 class="titre masque" id="t-services">Ce que je crée</h2>
       <ul class="tarifs">
         <li><h3>Page vitrine</h3><p>Une page claire pour présenter votre activité, avec un bouton WhatsApp. Rapide sur téléphone.</p><span class="prix">À partir de 70 000 FCFA</span></li>
@@ -85,55 +134,9 @@
     </div>
   </section>
 
-  <section class="section" id="projet" aria-labelledby="t-projet">
-    <div class="cadre grille">
-      <h2 class="titre masque" id="t-projet">Mon Maquis</h2>
-      <div class="mentions"><span class="mention mention-forte">En cours</span><span class="mention mention-forte">Projet personnel</span><span class="mention">Application mobile</span></div>
-      <dl class="fiche">
-        <div><dt>Le problème</dt><dd><p>Pour beaucoup de gérants de maquis et de bars, un fichier Excel est trop compliqué. Le stock, la caisse et les pertes se suivent mal, et le bénéfice reste flou.</p></dd></div>
-        <div><dt>Ma solution</dt><dd><p>Une application très simple, pensée pour des utilisateurs peu à l’aise avec l’écrit. Tout tient en quelques écrans : vendre, les arrivages de casiers, les pertes, les crédits des clients et le bilan du jour.</p></dd></div>
-      </dl>
-    </div>
-
-    <!-- SCÈNE : le téléphone reste fixe, les écrans défilent avec le scroll (5 paliers).
-         Pour changer un écran : remplace images/mon-maquis-N.* (mêmes noms). -->
-    <div class="scene scene-ecrans" data-scene data-paliers="5">
-      <div class="scene-stage cadre grille">
-        <div class="ecrans-texte" aria-hidden="true"><ol><li data-n="0"><p class="etiquette"><span class="planche compteur">1/5</span> Écran 1</p><h3>Premier lancement</h3><p class="texte-doux">Le gérant donne le nom de son maquis et choisit ses boissons.</p></li><li data-n="1"><p class="etiquette"><span class="planche compteur">2/5</span> Écran 2</p><h3>Vendre</h3><p class="texte-doux">Un appui = une vente. Chaque boisson est reconnue par son sticker, sans lire.</p></li><li data-n="2"><p class="etiquette"><span class="planche compteur">3/5</span> Écran 3</p><h3>Arrivage</h3><p class="texte-doux">Les arrivages de casiers : on entre le nombre, le stock monte.</p></li><li data-n="3"><p class="etiquette"><span class="planche compteur">4/5</span> Écran 4</p><h3>Pertes</h3><p class="texte-doux">Les pertes : la casse et les offerts, comptés au prix d’achat.</p></li><li data-n="4"><p class="etiquette"><span class="planche compteur">5/5</span> Écran 5</p><h3>Bilan</h3><p class="texte-doux">Le bilan du jour : bénéfice estimé, crédits à récupérer, stock à commander.</p></li></ol></div>
-        <div class="telephone"><div class="vitre"><div class="vitre-in"><ol class="bande" aria-label="Les écrans de Mon Maquis"><li><figure><picture><source type="image/avif" srcset="images/mon-maquis-1-260.avif 260w, images/mon-maquis-1.avif 520w" sizes="(min-width: 64rem) 22rem, 60vw"><img src="images/mon-maquis-1.webp" srcset="images/mon-maquis-1-260.webp 260w, images/mon-maquis-1.webp 520w" sizes="(min-width: 64rem) 22rem, 60vw" width="520" height="886" alt="Écran Bienvenue de Mon Maquis : le gérant touche les boissons qu'il vend (Castel, Beaufort, Bock, Guinness, Heineken, Bud)" loading="lazy" decoding="async"></picture><figcaption><b>Premier lancement</b>Le gérant donne le nom de son maquis et choisit ses boissons.</figcaption></figure></li><li><figure><picture><source type="image/avif" srcset="images/mon-maquis-2-260.avif 260w, images/mon-maquis-2.avif 520w" sizes="(min-width: 64rem) 22rem, 60vw"><img src="images/mon-maquis-2.webp" srcset="images/mon-maquis-2-260.webp 260w, images/mon-maquis-2.webp 520w" sizes="(min-width: 64rem) 22rem, 60vw" width="520" height="886" alt="Écran Vendre : la recette du jour en haut, et pour chaque boisson un compteur avec les boutons moins et plus" loading="lazy" decoding="async"></picture><figcaption><b>Vendre</b>Un appui = une vente. Chaque boisson est reconnue par son sticker, sans lire.</figcaption></figure></li><li><figure><picture><source type="image/avif" srcset="images/mon-maquis-3-260.avif 260w, images/mon-maquis-3.avif 520w" sizes="(min-width: 64rem) 22rem, 60vw"><img src="images/mon-maquis-3.webp" srcset="images/mon-maquis-3-260.webp 260w, images/mon-maquis-3.webp 520w" sizes="(min-width: 64rem) 22rem, 60vw" width="520" height="886" alt="Écran Arrivage : pour chaque boisson, le stock, les casiers à rendre et les boutons Reçu et Rendu" loading="lazy" decoding="async"></picture><figcaption><b>Arrivage</b>Les arrivages de casiers : on entre le nombre, le stock monte.</figcaption></figure></li><li><figure><picture><source type="image/avif" srcset="images/mon-maquis-4-260.avif 260w, images/mon-maquis-4.avif 520w" sizes="(min-width: 64rem) 22rem, 60vw"><img src="images/mon-maquis-4.webp" srcset="images/mon-maquis-4-260.webp 260w, images/mon-maquis-4.webp 520w" sizes="(min-width: 64rem) 22rem, 60vw" width="520" height="886" alt="Écran Pertes : les boutons Casse et Offert / Patron, puis la liste des boissons avec le bouton Ajouter" loading="lazy" decoding="async"></picture><figcaption><b>Pertes</b>Les pertes : la casse et les offerts, comptés au prix d’achat.</figcaption></figure></li><li><figure><picture><source type="image/avif" srcset="images/mon-maquis-5-260.avif 260w, images/mon-maquis-5.avif 520w" sizes="(min-width: 64rem) 22rem, 60vw"><img src="images/mon-maquis-5.webp" srcset="images/mon-maquis-5-260.webp 260w, images/mon-maquis-5.webp 520w" sizes="(min-width: 64rem) 22rem, 60vw" width="520" height="886" alt="Écran Bilan : bénéfice estimé après dépenses, total du mois, crédits clients à récupérer et alertes de stock" loading="lazy" decoding="async"></picture><figcaption><b>Bilan</b>Le bilan du jour : bénéfice estimé, crédits à récupérer, stock à commander.</figcaption></figure></li></ol></div></div></div>
-      </div>
-    </div>
-    <div class="cadre grille">
-      <p class="demo-note">Captures de l’application avec des données de démonstration.</p>
-      <dl class="fiche">
-        <div><dt>Le design</dt><dd><p>Des stickers de boissons dessinés par moi servent d’icônes : on reconnaît une boisson au premier coup d’œil, sans lire.</p></dd></div>
-        <div><dt>Sous le capot</dt><dd><p>Un seul fichier HTML, installable sur l’écran d’accueil du téléphone, qui fonctionne sans connexion. Chaque achat est protégé par un code d’activation (2 téléphones par code), vérifié par un petit serveur de licences.</p><div class="mentions"><span class="mention">HTML, CSS, JS</span><span class="mention">PWA</span><span class="mention">Hors connexion</span><span class="mention">Cloudflare</span></div></dd></div>
-        <div><dt>Où j’en suis</dt><dd><p>L’application est en ligne et le produit est créé sur Chariow. Les tests auprès de vrais gérants sont la prochaine étape.</p></dd></div>
-      </dl>
-      <p class="actions u-mt4"><a class="btn btn-plein" href="https://xlzrpfoi.mychariow.store/mon-maquis" target="_blank" rel="noopener">Voir Mon Maquis<svg class="ico" aria-hidden="true" focusable="false"><use href="#i-fleche"/></svg></a><a class="btn btn-trait" href="#contact">Une idée d’application ?</a></p>
-      <p class="texte-doux u-mt3">Les visuels de lancement sont présentés côté <a href="graphisme.html#affiches">Graphisme</a>.</p>
-    </div>
-  </section>
-
-  <section class="section" id="mariage" aria-labelledby="t-mariage">
-    <div class="cadre grille">
-      <h2 class="titre masque" id="t-mariage">Invitation de mariage</h2>
-      <div class="mentions"><span class="mention mention-forte">Démo en ligne</span><span class="mention mention-forte">Projet personnel</span><span class="mention">Site web</span></div>
-      <figure class="repere u-mt5"><picture><source type="image/avif" srcset="images/invitation-apercu-600.avif 600w, images/invitation-apercu.avif 1200w" sizes="(min-width: 90rem) 82rem, 92vw"><img src="images/invitation-apercu.webp" srcset="images/invitation-apercu-600.webp 600w, images/invitation-apercu.webp 1200w" sizes="(min-width: 90rem) 82rem, 92vw" width="1200" height="630" alt="Invitation de mariage DELYART : une enveloppe terracotta fermée par un sceau, avec le message « Vous êtes invité(e) »" loading="lazy" decoding="async"></picture><span class="tampon" aria-hidden="true"><b>Démo en ligne</b></span></figure>
-      <dl class="fiche">
-        <div><dt>Le besoin</dt><dd><p>Les faire-part papier coûtent cher et se perdent, et les cartes envoyées en photo sur WhatsApp ne donnent aucune information pratique. Les mariés veulent une invitation qui se partage d’un clic.</p></dd></div>
-        <div><dt>Ma solution</dt><dd><p>Une invitation animée : l’invité ouvre l’enveloppe et découvre l’histoire du couple, le programme, le lieu sur la carte, la tenue conseillée et un bouton « Je serai là » qui ouvre WhatsApp avec un message prêt à envoyer.</p><div class="mentions"><span class="mention">Enveloppe animée</span><span class="mention">Programme</span><span class="mention">RSVP WhatsApp</span><span class="mention">Musique</span></div></dd></div>
-        <div><dt>Un lien par invité</dt><dd><p>En ajoutant le nom de l’invité à la fin du lien, son nom s’affiche au-dessus de l’enveloppe. Sur un vieux téléphone, le site passe tout seul en mode léger, sans animation.</p></dd></div>
-        <div><dt>Sous le capot</dt><dd><p>Du HTML, du CSS et du JavaScript simples, sans framework. Tout se personnalise dans un seul fichier : prénoms, date, lieu, couleurs et numéro WhatsApp.</p><div class="mentions"><span class="mention">HTML, CSS, JS</span><span class="mention">Vercel</span><span class="mention">Un seul fichier de réglages</span></div></dd></div>
-        <div><dt>Le formulaire client</dt><dd><p>Pour une invitation sur mesure, le client remplit un formulaire de 10 questions. Ses réponses m’arrivent directement sur WhatsApp, prêtes à servir pour créer son invitation.</p></dd></div>
-        <div><dt>Où j’en suis</dt><dd><p>Le modèle est terminé et la démo est en ligne. Son bouton « Je serai là » m’envoie un message : les prochains tests seront de vrais futurs mariés.</p></dd></div>
-      </dl>
-      <p class="actions u-mt4"><a class="btn btn-plein" href="https://invitation-mariage-demo.vercel.app/" target="_blank" rel="noopener">Voir la démo<svg class="ico" aria-hidden="true" focusable="false"><use href="#i-fleche"/></svg></a><a class="btn btn-trait" href="#contact">Je veux la mienne</a></p>
-    </div>
-  </section>
-
   <section class="section" id="apropos" aria-labelledby="t-apropos">
     <div class="cadre grille">
+      <p class="rubrique"><span>03</span> // À propos</p>
       <h2 class="titre masque apropos-titre" id="t-apropos">Derrière DELYART, Jardel.</h2>
       <div class="apropos-texte">
         <p>Je suis graphiste et web designer indépendant à Abidjan. Je dessine des logos, des identités visuelles et des flyers, et je crée des applications simples, pensées d’abord pour le téléphone.</p>
@@ -154,8 +157,10 @@
 
   <section class="section contact" id="contact" aria-labelledby="t-contact">
     <div class="cadre grille">
+      <p class="rubrique"><span>04</span> // Contact</p>
       <h2 class="titre masque" id="t-contact">Une application ou un site à créer ?</h2>
       <p class="chapo"><span class="u-nw">Écrivez-moi</span>, je réponds vite.</p>
+      <p class="horloge"><span class="point" aria-hidden="true"></span>Abidjan · <time data-horloge>GMT</time> · heure locale</p>
       <p><a class="courriel" href="mailto:contact.delyart@gmail.com">contact.<wbr>delyart<wbr>@gmail.com</a></p>
       <ul class="actions">
         <li><a class="btn btn-plein" href="https://wa.me/2250757887372?text=Bonjour%2C%20j%27ai%20vu%20votre%20portfolio%20DELYART%20%28Web%29.%20J%27aimerais%20discuter%20d%27un%20projet%20d%27application%20ou%20de%20site.%20Voici%20mon%20besoin%20%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg>Écrire sur WhatsApp</a></li>
@@ -171,6 +176,7 @@
     <ul>
       <li><a href="index.html">Accueil</a></li>
       <li><a href="graphisme.html">Univers Graphisme</a></li>
+      <li><a href="projets.html">Tous les projets</a></li>
       <li><a href="https://instagram.com/delyart" target="_blank" rel="noopener">Instagram</a></li>
       <li><a href="https://behance.net/delyart" target="_blank" rel="noopener">Behance</a></li>
       <li><a href="mentions-legales.html">Mentions légales</a></li>

@@ -520,3 +520,101 @@ a:active,button:active{translate:0 1px}
 .legal ul{display:block;list-style:disc;padding-left:1.25em}
 .legal .maj{margin-top:var(--e3);font-size:var(--t1)}
 .legal a{text-decoration:underline}
+
+/* ---------- 12. Projets : le slider (V19) ----------
+   Défilement natif : le doigt (ou la molette horizontale) fait glisser, chaque projet s'aligne tout seul.
+   Sans JavaScript le slider fonctionne déjà ; le script ajoute seulement les flèches ‹ › et le compteur. */
+.bloc-theme{background:var(--fond);color:var(--texte)}
+.projets-tete{border-top:0;padding-bottom:var(--e5)}
+.sommaire{display:flex;flex-wrap:wrap;gap:var(--e1);margin-top:var(--e4)}
+.slider{margin-top:var(--e4)}
+.slider-piste{display:flex;gap:var(--goutt);overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none}
+.slider-piste::-webkit-scrollbar{display:none}
+.slider-piste:focus-visible{outline:3px solid var(--texte);outline-offset:6px}
+.slide{position:relative;flex:0 0 100%;scroll-snap-align:start;display:grid;gap:var(--e3);align-content:start}
+.slide-visuel{display:flex;align-items:center;justify-content:center;gap:var(--e2);height:clamp(15rem,62vw,28rem);padding:var(--e3);overflow:hidden;background:color-mix(in srgb,var(--texte) 7%,var(--fond));border:var(--fil) solid var(--trait)}
+.slide-visuel img,.slide-visuel svg{flex:0 1 auto;min-width:0;max-width:100%;height:100%;width:auto;object-fit:contain}
+.slide-visuel svg{aspect-ratio:1}
+.slide-texte{display:flex;flex-direction:column;align-items:flex-start}
+.slide-texte .etiquette{margin-bottom:var(--e2)}
+.slide-texte h3{font-size:var(--t4);line-height:1.05;max-width:18ch}
+.slide-texte .texte-doux{margin-top:var(--e2);font-size:var(--t2);line-height:1.5rem}
+.slide-lien{text-decoration:none}
+.slide-lien::after{content:"";position:absolute;inset:0}
+.slide-lien:focus-visible{outline:none}
+.slide-lien:focus-visible::after{outline:3px solid var(--texte);outline-offset:3px}
+.slide-voir{display:inline-flex;align-items:center;gap:var(--e1);margin-top:var(--e3);padding-bottom:2px;border-bottom:var(--fil-fort) solid var(--texte);font-weight:700}
+.slide-voir .ico{width:1.25rem;height:1.25rem;transition:transform var(--d-1) var(--c-pose)}
+.slide:hover .slide-voir .ico{transform:translateX(4px)}
+.slider-commandes{display:flex;flex-wrap:wrap;align-items:center;gap:var(--e2);margin-top:var(--e4)}
+.slider-btn,.slider-etat{display:none}
+.js .slider-btn{display:inline-flex;width:var(--h-btn);padding:0}
+.js .slider-etat{display:block;min-width:5ch;text-align:center;font:700 var(--t2)/1 var(--f-texte);font-variant-numeric:tabular-nums;color:var(--doux)}
+.slider-etat b{color:var(--texte)}
+.slider-btn:disabled{opacity:.35;pointer-events:none}
+.ico-retour{transform:rotate(180deg)}
+.btn:hover .ico-retour,.btn:focus-visible .ico-retour{transform:rotate(180deg) translateX(4px)}
+.slider-tous{margin-left:auto}
+@media (min-width:64rem){
+  .slide{grid-template-columns:7fr 5fr;gap:var(--e5);align-items:center}
+  .slide-texte h3{font-size:var(--t5);line-height:.98}
+}
+.projets-tete .chapo{margin-top:var(--e3)}
+
+/* ---------- 13. Plus vivant (V20) : rubriques numérotées, bande qui défile, horloge, effets au survol ---------- */
+.rubrique{display:flex;align-items:baseline;gap:var(--e1);margin-bottom:var(--e2);font:700 var(--t1)/1.5rem var(--f-texte);text-transform:uppercase;letter-spacing:.08em;color:var(--note)}
+.rubrique span{color:var(--texte);font-variant-numeric:tabular-nums}
+/* Bande de services qui défile (se met en pause au survol ; immobile si « réduire les animations ») */
+.bande-defil{overflow:hidden;border-block:var(--fil) solid var(--trait);padding-block:var(--e2)}
+.bande-defil .piste{display:flex;width:max-content;animation:defile 45s linear infinite}
+.bande-defil ul{display:flex;flex:none}
+.bande-defil li{white-space:nowrap;font:700 var(--t3)/1.2 var(--f-titre);letter-spacing:-.01em;padding-right:var(--e4)}
+.bande-defil li::after{content:"/";margin-left:var(--e4);color:var(--note);font-weight:400}
+.bande-defil:hover .piste{animation-play-state:paused}
+@keyframes defile{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){
+  .bande-defil .piste{animation:none;width:auto;flex-wrap:wrap}
+  .bande-defil ul[aria-hidden]{display:none}
+  .bande-defil ul{flex-wrap:wrap;row-gap:var(--e1);padding-inline:var(--marge)}
+}
+/* Horloge d'Abidjan */
+.horloge{display:flex;align-items:center;gap:var(--e1);margin-top:var(--e3);font:700 var(--t1)/1.5rem var(--f-texte);text-transform:uppercase;letter-spacing:.08em;color:var(--doux)}
+.horloge time{color:var(--texte);font-variant-numeric:tabular-nums}
+.horloge .point{width:.5rem;height:.5rem;border-radius:var(--r-rond);background:var(--texte)}
+@media (prefers-reduced-motion:no-preference){.horloge .point{animation:pouls 2s ease-in-out infinite}}
+@keyframes pouls{50%{opacity:.25}}
+/* Survol des projets : le visuel se soulève, le titre se souligne */
+.slide-visuel img,.slide-visuel svg{transition:transform var(--d-2) var(--c-pose)}
+.slide:hover .slide-visuel img,.slide:hover .slide-visuel svg{transform:translateY(-6px) scale(1.03)}
+.slide-lien{background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repeat;transition:background-size var(--d-2) var(--c-trace)}
+.slide:hover .slide-lien,.slide-lien:focus-visible{background-size:100% 2px}
+/* Côté Web : trame de plan technique derrière les projets */
+.theme-encre .projets,.web .projets{--grille:color-mix(in srgb,var(--trait) 40%,transparent);background-image:linear-gradient(var(--grille) var(--fil),transparent var(--fil)),linear-gradient(90deg,var(--grille) var(--fil),transparent var(--fil));background-size:4rem 4rem;background-position:-1px -1px}
+.web .projets .slide-visuel{background:var(--fond)}
+
+/* ---------- 14. Hero Web (V21) : titre qui se lève mot à mot, écran qui flotte, projecteur sur la grille ---------- */
+.hero-web{min-height:calc(100svh - var(--h-entete));display:grid;align-content:center;padding-block:var(--e5)}
+.hero-web .titre-h1{font-size:clamp(2.5rem,min(1rem + 6.4vw,.5rem + 10svh),7rem)}
+.mot{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.14em;margin-bottom:-.14em}
+.mot>span{display:inline-block}
+.anim .mot>span{animation:monte 900ms var(--c-pose) both;animation-delay:calc(var(--i) * 70ms + 150ms)}
+@keyframes monte{from{transform:translateY(105%)}}
+.hero-tel-zone{display:none}
+@media (min-width:64rem){
+  .hero-web .rubrique,.hero-web .titre-h1{grid-column:1/9}
+  .hero-web .chapo,.hero-web .actions{grid-column:1/7}
+  .hero-tel-zone{display:block;position:relative;grid-column:9/13;grid-row:1/5;align-self:center;justify-self:center;width:min(100%,16rem);perspective:900px}
+  .hero-tel{--rx:0deg;--ry:0deg;overflow:hidden;aspect-ratio:520/886;border:2px solid var(--texte);border-radius:var(--r-tel);background:#000;transform:rotateX(var(--rx)) rotateY(var(--ry));transition:transform var(--d-2) var(--c-pose)}
+  .hero-tel img{width:100%;height:100%;object-fit:cover}
+  .pastille{position:absolute;padding:.375rem .75rem;background:var(--fond);border:var(--fil-fort) solid var(--texte);font:700 var(--t1)/1.2 var(--f-texte);text-transform:uppercase;letter-spacing:.08em;white-space:nowrap}
+  .pastille.p1{top:14%;left:-22%}
+  .pastille.p2{bottom:16%;right:-6%}
+}
+@media (prefers-reduced-motion:no-preference){
+  .anim .hero-tel-zone{animation:flotte 6s ease-in-out infinite}
+  .anim .pastille.p2{animation:flotte 6s ease-in-out -3s infinite}
+}
+@keyframes flotte{50%{translate:0 -10px}}
+/* Projecteur : une grille de points n'apparaît que sous le curseur */
+.hero-web::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:0;transition:opacity var(--d-2);background:radial-gradient(circle,var(--texte) 1.2px,transparent 1.7px) 0 0/32px 32px;-webkit-mask-image:radial-gradient(circle 190px at var(--mx,50%) var(--my,50%),#000,transparent);mask-image:radial-gradient(circle 190px at var(--mx,50%) var(--my,50%),#000,transparent)}
+.hero-web.sonde::after{opacity:.6}

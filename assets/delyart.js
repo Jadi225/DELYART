@@ -20,6 +20,51 @@
   /* 2. Année du pied de page */
   document.querySelectorAll('[data-annee]').forEach(el => { el.textContent = new Date().getFullYear(); });
 
+  /* 2 bis. Slider « Projets » : le défilement natif (doigt, snap) fait déjà le travail.
+     Le script ajoute les flèches ‹ ›, le compteur 01 / 05 et les flèches du clavier. */
+  document.querySelectorAll('[data-slider]').forEach(sl => {
+    const piste = sl.querySelector('.slider-piste');
+    const slides = [...piste.children];
+    const prec = sl.querySelector('[data-prec]'), suiv = sl.querySelector('[data-suiv]');
+    const cur = sl.querySelector('[data-cur]'), tot = sl.querySelector('[data-tot]');
+    const deux = n => String(n).padStart(2, '0');
+    tot.textContent = deux(slides.length);
+    const index = () => {
+      const x = piste.getBoundingClientRect().left;
+      let best = 0, d = Infinity;
+      slides.forEach((s, i) => { const e = Math.abs(s.getBoundingClientRect().left - x); if (e < d) { d = e; best = i; } });
+      return best;
+    };
+    const aller = i => {
+      i = borne(i, 0, slides.length - 1);
+      const gauche = slides[i].getBoundingClientRect().left - piste.getBoundingClientRect().left + piste.scrollLeft;
+      piste.scrollTo({ left: gauche, behavior: anim ? 'smooth' : 'auto' });
+    };
+    let t = 0;
+    const maj = () => {
+      t = 0;
+      const i = index();
+      cur.textContent = deux(i + 1);
+      prec.disabled = i === 0;
+      suiv.disabled = i === slides.length - 1;
+    };
+    piste.addEventListener('scroll', () => { if (!t) t = requestAnimationFrame(maj); }, { passive: true });
+    addEventListener('resize', maj, { passive: true });
+    prec.addEventListener('click', () => aller(index() - 1));
+    suiv.addEventListener('click', () => aller(index() + 1));
+    piste.addEventListener('keydown', e => {
+      if (e.key === 'ArrowLeft') { e.preventDefault(); aller(index() - 1); }
+      if (e.key === 'ArrowRight') { e.preventDefault(); aller(index() + 1); }
+    });
+    maj();
+  });
+
+  /* 2 ter. Horloge d'Abidjan (heure locale du visiteur sans importance : on affiche toujours l'heure d'Abidjan) */
+  document.querySelectorAll('[data-horloge]').forEach(el => {
+    const maj = () => { el.textContent = new Date().toLocaleTimeString('fr-FR', { timeZone: 'Africa/Abidjan', hour: '2-digit', minute: '2-digit' }) + ' GMT'; };
+    maj(); setInterval(maj, 10000);
+  });
+
   if (!('IntersectionObserver' in window)) return;
 
   if (!anim) return; // mouvement réduit : la version statique est complète, on s'arrête là
@@ -67,6 +112,34 @@
     let retard = 0;
     addEventListener('resize', () => { clearTimeout(retard); retard = setTimeout(construire, 250); }, { passive: true });
     new IntersectionObserver(es => es.forEach(e => champ.classList.toggle('en-pause', !e.isIntersecting))).observe(heroWeb); // pause hors écran
+  }
+
+  /* a bis. Hero Web : projecteur de points + inclinaison de l'écran, qui suivent la souris (souris seulement) */
+  if (heroWeb && souris) {
+    const tel = heroWeb.querySelector('.hero-tel');
+    let mx = 0, my = 0, r2 = 0;
+    const MAXY = 10, MAXX = 8; // inclinaison maximale en degrés
+    const poser = () => {
+      r2 = 0;
+      const r = heroWeb.getBoundingClientRect();
+      heroWeb.style.setProperty('--mx', (mx - r.left) + 'px');
+      heroWeb.style.setProperty('--my', (my - r.top) + 'px');
+      if (tel) {
+        const nx = borne((mx - (r.left + r.width / 2)) / (r.width / 2), -1, 1);
+        const ny = borne((my - (r.top + r.height / 2)) / (r.height / 2), -1, 1);
+        tel.style.setProperty('--ry', (nx * MAXY).toFixed(2) + 'deg');
+        tel.style.setProperty('--rx', (-ny * MAXX).toFixed(2) + 'deg');
+      }
+    };
+    heroWeb.addEventListener('pointermove', e => {
+      mx = e.clientX; my = e.clientY;
+      heroWeb.classList.add('sonde');
+      if (!r2) r2 = requestAnimationFrame(poser);
+    }, { passive: true });
+    heroWeb.addEventListener('pointerleave', () => {
+      heroWeb.classList.remove('sonde');
+      if (tel) { tel.style.setProperty('--rx', '0deg'); tel.style.setProperty('--ry', '0deg'); }
+    });
   }
 
   /* b. Logo à démonter : on attrape une pièce, au lâcher elle revient avec un ressort */
